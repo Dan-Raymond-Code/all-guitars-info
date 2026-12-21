@@ -1209,31 +1209,32 @@ figcaption {
   #scrollTopBtn:hover {
     background-color: var(
       --scrolltop-button-hover-bg-color
-    ); /* #303030; scrolltop-button-hover-bg-color*/
+    ); 
   }
 }
 
 .logo-container {
-  padding-block-start: 2px;
-  margin-block-end: -3px;
+  padding-block-start: 5px;
+  margin-block-end: 1px;
+  margin-block-start: 5px;
 }
 
 .logo-mobile {
   max-width: 55px;
   border-radius: 50%;
-  padding-top: 5px;
-  padding-bottom: 5px;
+  border: 2px solid #ee2838;
+  aspect-ratio: 1 / 1;
 }
 
 @media (min-width: 576px) {
   .logo-container {
     padding-block-start: 2px;
-    margin-block-end: -0.1rem;
   }
 
   .logo-main {
     max-width: 80px;
     border-radius: 50%;
+    border: 2px solid #ee2838;
   }
 }
 
