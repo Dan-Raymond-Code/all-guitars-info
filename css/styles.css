@@ -369,6 +369,7 @@ blockquote > div > div > cite {
   border-top: 3px solid var(--border-color);
   border-bottom-left-radius: 15px;
   border-bottom-right-radius: 15px;
+  padding-block: 0.5rem;
 }
 
 .grid-lside-desktop {
@@ -713,6 +714,12 @@ blockquote > div > div > cite {
   }
 }
 
+/* .logo-footer {
+  max-width: 80px;
+  border-radius: 50%;
+  border: 2px solid #ee2838;
+} */
+
 .footer-div {
   padding-block: 0.5rem;
 }
@@ -724,6 +731,27 @@ blockquote > div > div > cite {
 
 .footer-div a:hover {
   text-decoration: underline;
+}
+
+.footer-div .footer-grid-wrapper {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+@media (min-width: 576px) {
+  .footer-div .footer-grid-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+  }
+}
+
+.footer-grid-cell {
+  display: grid;
+  place-items: center;
 }
 
 .fade-in-image {
@@ -1207,9 +1235,7 @@ figcaption {
   }
 
   #scrollTopBtn:hover {
-    background-color: var(
-      --scrolltop-button-hover-bg-color
-    ); 
+    background-color: var(--scrolltop-button-hover-bg-color);
   }
 }
 
@@ -1226,12 +1252,25 @@ figcaption {
   aspect-ratio: 1 / 1;
 }
 
+.logo-footer {
+  max-width: 80px;
+  border-radius: 50%;
+  border: 2px solid #ee2838;
+  aspect-ratio: 1 / 1;
+}
+
+.logo-main {
+  max-width: 80px;
+  border-radius: 50%;
+  border: 2px solid #ee2838;
+}
+
 @media (min-width: 576px) {
   .logo-container {
     padding-block-start: 2px;
   }
 
-  .logo-main {
+  .logo-footer {
     max-width: 80px;
     border-radius: 50%;
     border: 2px solid #ee2838;
